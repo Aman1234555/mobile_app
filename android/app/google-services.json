@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "723127887870",
+    "project_id": "medicine-reminder-app-e125e",
+    "storage_bucket": "medicine-reminder-app-e125e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:723127887870:android:79045c90e4c31c8ed782af",
+        "android_client_info": {
+          "package_name": "com.example.medicine_reminder_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSXYsx6pjkl-loMDYIP6A8F3YoR5YWg9Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
